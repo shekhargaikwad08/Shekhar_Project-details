@@ -1,0 +1,42 @@
+This repository contains a reusable Power BI dashboard template designed for enterprise-level reporting and analytics. The template was built to standardize dashboard development, improve reporting consistency, and accelerate delivery across multiple business use cases.
+
+Key Features
+Interactive and dynamic Power BI visuals
+Reusable report layouts and themes
+KPI cards and executive summary pages
+Drill-through and cross-filtering functionality
+Responsive slicers and navigation panels
+Standardized color themes and formatting
+Optimized data model structure for performance
+Support for scalable and modular dashboard development
+Technologies Used
+Power BI Desktop
+DAX
+Power Query (M Language)
+SQL
+Azure / Data Warehouse integrations
+Purpose
+
+The goal of this template is to provide a scalable foundation for building business intelligence dashboards while maintaining:
+
+Consistent UI/UX across reports
+Faster development lifecycle
+Better report maintainability
+Improved user interaction and experience
+Use Cases
+
+This template can be adapted for:
+
+Finance Reporting
+HR Analytics
+Sales & Marketing Dashboards
+Operational Reporting
+Executive Leadership Reporting
+Notes
+
+This repository contains a generalized template structure intended for demonstration and learning purposes. Any confidential business data, proprietary metrics, or organization-specific information has been excluded or anonymized.
+
+Author
+
+Shekhar Gaikwad
+BI Analytics Engineer | Power BI Developer | Data Analyst
