@@ -1,4 +1,6 @@
-This repository contains a reusable Power BI dashboard template designed for enterprise-level reporting and analytics. The template was built to standardize dashboard development, improve reporting consistency, and accelerate delivery across multiple business use cases.
+This repository contains a reusable Power BI dashboard template designed for enterprise-level reporting and analytics. 
+The template was built to standardize dashboard development, improve reporting consistency, 
+and accelerate delivery across multiple business use cases.
 
 Key Features
 Interactive and dynamic Power BI visuals
